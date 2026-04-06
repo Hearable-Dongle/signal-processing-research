@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import threading
 import time
+import uuid
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
@@ -64,6 +65,10 @@ def _format_decimal_token(value: float) -> str:
     return token.replace("-", "neg").replace(".", "p")
 
 
+def _short_capture_suffix() -> str:
+    return uuid.uuid4().hex[:8]
+
+
 def default_speaker_output_path(
     *,
     speaker_id: str,
@@ -74,7 +79,7 @@ def default_speaker_output_path(
     speaker_token = _slugify_token(speaker_id)
     distance_token = _format_decimal_token(distance_m)
     doa_token = _format_decimal_token(doa_deg)
-    return f"{mic_profile.name}/{speaker_token}_d{distance_token}m_doa{doa_token}deg"
+    return f"{mic_profile.name}/{speaker_token}_d{distance_token}m_doa{doa_token}deg_{_short_capture_suffix()}"
 
 
 def default_noise_output_path(
@@ -82,7 +87,7 @@ def default_noise_output_path(
     identifier: str,
     mic_profile: MicProfile = DEFAULT_MIC_PROFILE,
 ) -> str:
-    return f"{mic_profile.name}/{_slugify_token(identifier)}"
+    return f"{mic_profile.name}/{_slugify_token(identifier)}_{_short_capture_suffix()}"
 
 
 def sanitize_relative_output_path(relative_output_path: str) -> Path:
