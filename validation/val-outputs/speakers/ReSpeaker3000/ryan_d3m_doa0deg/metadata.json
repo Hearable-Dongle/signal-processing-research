@@ -1,0 +1,75 @@
+{
+  "artifacts": {
+    "channels": [
+      {
+        "channelIndex": 0,
+        "filename": "channel_000.wav"
+      },
+      {
+        "channelIndex": 1,
+        "filename": "channel_001.wav"
+      },
+      {
+        "channelIndex": 2,
+        "filename": "channel_002.wav"
+      },
+      {
+        "channelIndex": 3,
+        "filename": "channel_003.wav"
+      },
+      {
+        "channelIndex": 4,
+        "filename": "channel_004.wav"
+      },
+      {
+        "channelIndex": 5,
+        "filename": "channel_005.wav"
+      }
+    ],
+    "sampleRateHz": 16000
+  },
+  "deviceName": "ReSpeaker 4 Mic Array (UAC1.0): USB Audio (hw:2,0)",
+  "micArrayProfile": "ReSpeaker3000",
+  "notes": "",
+  "recordingId": "ryan_d3m_doa0deg",
+  "sessionId": "ryan_d3m_doa0deg",
+  "speakers": [
+    {
+      "speakerName": "ryan",
+      "speakingPeriods": [
+        {
+          "directionDeg": 0.0,
+          "endSec": 8.0169375,
+          "startSec": 0.0
+        }
+      ]
+    }
+  ],
+  "startedAtIso": "2026-04-06T02:11:32.317384+00:00",
+  "status": "ready",
+  "stoppedAtIso": "2026-04-06T02:11:40.547256+00:00",
+  "validation": {
+    "captureType": "speaker",
+    "distanceM": 3.0,
+    "durationSec": 8.0169375,
+    "micProfile": {
+      "activeChannelMap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "channelCount": 6,
+      "channelDoaDeg": {
+        "1": 225.0,
+        "2": 45.0,
+        "3": 135.0,
+        "4": 315.0
+      },
+      "name": "ReSpeaker3000",
+      "sampleRateHz": 16000,
+      "sideLengthM": 0.0457
+    },
+    "speakerId": "ryan"
+  }
+}
